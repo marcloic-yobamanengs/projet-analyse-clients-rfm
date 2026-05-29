@@ -34,6 +34,7 @@ Cette analyse vise à répondre aux questions suivantes :
 
 ## Structure du projet
 
+```text
 Projet_2_Analyse_Clients_RFM
 │
 ├── data_raw/
@@ -48,6 +49,7 @@ Projet_2_Analyse_Clients_RFM
 │   └── init_duckdb.sql
 │
 └── README.md
+```
 
 ## Données utilisées
 
